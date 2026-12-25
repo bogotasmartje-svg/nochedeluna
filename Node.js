@@ -2,8 +2,8 @@ const https = require('https');
 const fs = require('fs');
 
 const opciones = {
-  key: fs.readFileSync('ruta/a/tu-clave-privada.key'),
-  cert: fs.readFileSync('ruta/a/tu-certificado.crt')
+  key: fs.readFileSync('https://github.com/bogotasmartje-svg/nochedeluna/settings/secrets/actions/API_KEY'),
+  cert: fs.readFileSync('https://github.com/bogotasmartje-svg/nochedeluna/settings/secrets/actions/API_CRT')
   // Si usas un archivo .pfx:
   // pfx: fs.readFileSync('ruta/a/tu-certificado.pfx'),
   // passphrase: 'tu_contraseña_del_certificado'
