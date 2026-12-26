@@ -1,4 +1,4 @@
-const url = new URL("https://bogotasmartje-svg.github.io");
+const url = new URL("window.location.href");
 url.pathname = "https://cosechadeluna.one";
 url.searchParams.set("vista", "resumen"); // agrega o sobrescribe
 
