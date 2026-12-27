@@ -1,0 +1,13 @@
+{
+  "customDomainId": "shre-ink",
+  "domain": "shre.ink",
+  "slug": "ofertas",
+  "url": "https://shre.ink/ofertas",
+  "destination": "https://loja.exemplo.com.br/ofertas?utm_source=api",
+  "title": "Ofertas da loja",
+  "projectId": "7c1e9a52-3b0d-4f6e-9a8b-2d5f1c0e4b71",
+  "status": "available",
+  "requiresPassword": false,
+  "createdAt": "2026-12-14T14:32:08.512Z",
+  "updatedAt": "2026-12-14T14:32:08.512Z"
+}
