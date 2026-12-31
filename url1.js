@@ -1,5 +1,5 @@
-let url = new URL('https://bogotasmartje-svg.github.io/nochedeluna/fo=4&bar=6');
-let params = new URLSearchParams(url.search.slice(1));
+let url = new URL(window.location.href);
+
 
 //Add another parameter.
 params.set('par', 5);
